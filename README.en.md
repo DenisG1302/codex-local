@@ -137,7 +137,7 @@ Each queued message has its own model, reasoning level and speed. Edit a waiting
 
 ## Keep several tasks in view
 
-Focus mode gives the current conversation more room while keeping running tasks and unread results alongside it.
+Focus mode gives the current conversation more room while keeping running tasks and unread results alongside it. When you reach the end of a reply, all earlier replies in that chat are marked as read too.
 
 ![Focus mode in the dark Polar theme with one large conversation and four task cards](assets/screenshots/en/focus-dark.png)
 
