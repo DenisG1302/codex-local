@@ -14,7 +14,7 @@ This repository contains **installers and documentation**. Application source co
 
 ![Codex Local desktop workspace with projects, a launch checklist and usage limits](assets/screenshots/en/workspace-light.png)
 
-<p align="center"><sub>Codex Local 0.8.77 · Actual interface with demo projects and conversations.</sub></p>
+<p align="center"><sub>Codex Local 0.8.132 · Actual interface with demo projects and conversations.</sub></p>
 
 ## Features
 
@@ -42,6 +42,8 @@ The interface is available in English and Russian. Choose your language in Setti
 | Themes that fit you | Ten light and ten dark palettes, high contrast, and custom background and accent colors with live previews |
 
 Projects and chats sync regardless of when they were created. To apply changes from Codex Local to Codex, fully close Codex, wait for synchronization confirmation in Codex Local’s “Settings → Connection”, then reopen Codex.
+
+Use the round waveform button to start GPT Live. Talk through a task and give Codex instructions in the same chat. Choose a voice and speaking style in Settings → GPT Live. On a phone, the microphone requires HTTPS.
 
 For Computer Use, keep the official Codex app running with its Computer Use plugin enabled.
 
