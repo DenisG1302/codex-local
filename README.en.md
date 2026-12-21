@@ -43,7 +43,7 @@ The interface is available in English and Russian. Choose your language in Setti
 
 Projects and chats sync regardless of when they were created. To apply changes from Codex Local to Codex, fully close Codex, wait for synchronization confirmation in Codex Local’s “Settings → Connection”, then reopen Codex.
 
-Use the round waveform button to start GPT Live. Talk through a task and give Codex instructions in the same chat. Choose a voice and speaking style in Settings → GPT Live. On a phone, the microphone requires HTTPS.
+Use the waveform button to start GPT Live in the current chat. The button next to the microphone opens the [conversation window](assets/screenshots/en/gpt-live.png). The transcript stays in your chat history. Choose a voice and speaking style in Settings → GPT Live. Phones require HTTPS.
 
 For Computer Use, keep the official Codex app running with its Computer Use plugin enabled.
 
